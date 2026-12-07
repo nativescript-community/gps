@@ -61,9 +61,9 @@ export interface Options {
     onLocationPaused?: () => void;
 
     /**
-     * android only
+     * android only. `fused` exists from Android 12 (API 31), requesting it earlier throws.
      */
-    provider?: 'gps' | 'network' | 'passive';
+    provider?: 'gps' | 'network' | 'passive' | 'fused';
 
     nmeaAltitude?: boolean;
 }
