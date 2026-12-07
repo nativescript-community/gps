@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.12](https://github.com/nativescript-community/gps/compare/v3.1.11...v3.1.12) (2026-12-07)
+
+### Bug Fixes
+
+* android "fused" provider typing ([54be30e](https://github.com/nativescript-community/gps/commit/54be30ead8f8d8a12d040934d773eeaaff217dff))
+
 ## [3.1.11](https://github.com/nativescript-community/gps/compare/v3.1.10...v3.1.11) (2026-12-07)
 
 **Note:** Version bump only for package gps
